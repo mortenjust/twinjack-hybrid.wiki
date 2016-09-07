@@ -1,7 +1,10 @@
 #Architecture
 ## Timestamp
-The mac app passes position like this. 0 is the absolute beginning. In seconds. 
-`window.startSong({track:"Golden Green", artist:"Agnes Obel", album:"Golden Green", position:231})`
+The mac app passes position like this. `0` is the absolute beginning. The number represents the position in seconds.
+ 
+```swift
+window.startSong({track:"Golden Green", artist:"Agnes Obel", album:"Golden Green", position:231})
+```
 
 The above example should replace the need for a `resumeSong` call. 
 
