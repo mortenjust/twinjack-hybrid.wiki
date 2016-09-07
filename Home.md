@@ -1,5 +1,3 @@
-Welcome to the twinjack-hybrid wiki!
-
 #Architecture
 ## Timestamp
 The mac app passes position like this. 0 is the absolute beginning. In seconds. 
