@@ -8,12 +8,11 @@ window.startSong({track:"Golden Green", artist:"Agnes Obel", album:"Golden Green
 
 The above example should replace the need for a `resumeSong` call. 
 
-## DJ presses Pause
+## DJ presses Pause, a track runs out, Spotify closes, or the connection is lost
 The mac app now calls `window.pauseSong()`. The Twinjack player also pauses. For Youtube videos, this literally means the video pauses. 
+After three minutes: "This DJ is currently not playing"
 
-## DJ stops playing
-Within the first 3 minutes: Nothing. The Twinjack player just lets the current track run out. 
-After 3 minutes: "This DJ is currently not playing"
+Background: The 3 minutes buffer time is there to give the DJ some slack time to find a new track. 
 
 ## DJ loses connection
 See Pausing
