@@ -21,7 +21,7 @@ The album art always takes up the entire window, and is cropped by it. I think `
 
 There is `opacity: 0.71; background: #000000;` layer on top of the album art to protect the text
 
-# 
+# Log in 
 <img src="https://cloud.githubusercontent.com/assets/1548468/18618408/0f4bf89c-7d9b-11e6-8f88-2a80646c174a.png">
 
 Background is black. Text label is `font-family: SFUIText-Light;font-size: 17px;color: #FFFFFF;`
