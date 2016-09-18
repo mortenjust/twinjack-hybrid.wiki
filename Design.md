@@ -43,5 +43,10 @@ text-align:center;
 letter-spacing: 0px;
 ```
 
+Button has 20dp padding top and bottom, 15dp right and left. 
+
+The asset is <a href="https://github.com/mortenjust/twinjack-hybrid/blob/master/ux/assets/Twitter_bird_logo_2012%403x.png">here</a>
+
+
 Button always has a 30dp spacing between left, right and bottom and expands horizontally if the window is resized
 
