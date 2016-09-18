@@ -20,3 +20,28 @@ The label stays centered and changes its width according to the window width
 The album art always takes up the entire window, and is cropped by it. I think `background-size: cover;` does exactly that. 
 
 There is `opacity: 0.71; background: #000000;` layer on top of the album art to protect the text
+
+# 
+<img src="https://cloud.githubusercontent.com/assets/1548468/18618408/0f4bf89c-7d9b-11e6-8f88-2a80646c174a.png">
+
+Background is black. Text label is `font-family: SFUIText-Light;font-size: 17px;color: #FFFFFF;`
+
+Button:
+```css
+opacity: 0.1;
+background: #FFFFFF;
+border-radius: 9px;
+```
+
+Button label
+```css
+/* Sign in with Twitter: */
+font-family: SFUIText-Light;
+font-size: 17px;
+color: #FFFFFF;
+text-align:center;
+letter-spacing: 0px;
+```
+
+Button always has a 30dp spacing between left, right and bottom and expands horizontally if the window is resized
+
