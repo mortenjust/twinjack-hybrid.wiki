@@ -7,3 +7,9 @@ defaults write com.mortenjust.Twinjack "customServer" -string "http://yourcustom
 ```bash
 defaults delete com.mortenjust.Twinjack
 ```
+
+# Problems?
+Delete this folder
+```
+~/Library/Containers/com.mortenjust.Twinjack
+```
